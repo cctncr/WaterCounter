@@ -1,0 +1,372 @@
+# ============================================
+# Gradle Build System
+# ============================================
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+*.gradle.kts.cached
+gradlew.lock
+.gradle-enterprise/
+
+# Gradle cache
+caches/
+daemon/
+native/
+wrapper/
+kotlin-dsl/
+
+# ============================================
+# Kotlin & KMP Specific
+# ============================================
+*.kotlin_module
+.kotlin/
+kotlin-js-store/
+kotlin-multiplatform/
+
+# Kotlin compiled output
+*.class
+*.jar
+*.war
+*.ear
+
+# Kotlin Native
+*.klib
+*.bc
+.konan/
+
+# ============================================
+# SQLDelight Generated Files
+# ============================================
+**/generated/sqldelight/
+**/sqldelight/
+**/commonMain/sqldelight/databases/
+**/commonMain/kotlin/**/database/generated/
+sqldelight-generated/
+
+# ============================================
+# Ktor
+# ============================================
+ktor-cache/
+.ktor/
+ktor.log
+application.log
+
+# ============================================
+# Koin
+# ============================================
+koin-generated/
+.koin/
+
+# ============================================
+# Android Platform
+# ============================================
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Android build output
+*/build/
+captures/
+.externalNativeBuild/
+.cxx/
+output.json
+
+# Android NDK
+obj/
+.ndkBuild/
+
+# Android Signing Files
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Android Lint
+lint/
+lint-report.html
+lint-results.xml
+
+# Android Profiler
+*.hprof
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Android Studio generated files
+.idea/caches/
+.idea/libraries/
+.idea/shelf/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/.name
+.idea/compiler.xml
+.idea/copyright/profiles_settings.xml
+.idea/encodings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/scopes/scope_settings.xml
+.idea/vcs.xml
+.idea/jsLibraryMappings.xml
+.idea/datasources.xml
+.idea/dataSources.ids
+.idea/sqlDataSources.xml
+.idea/dynamic.xml
+.idea/uiDesigner.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+.idea/jarRepositories.xml
+.idea/navEditor.xml
+
+# Keep specific IDEA files
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+!.idea/runConfigurations/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# ============================================
+# iOS Platform (Xcode)
+# ============================================
+**/iosApp/build/
+**/iosApp/Pods/
+**/iosApp/Podfile.lock
+**/iosApp/.symlinks/
+**/iosApp/xcuserdata/
+**/iosApp/**/*.xcscmblueprint
+**/iosApp/**/*.xccheckout
+**/iosApp/**/*.xcworkspace/
+!**/iosApp/**/*.xcworkspace/contents.xcworkspacedata
+
+# Xcode workspace
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+*.xcuserdatad/
+
+# Xcode build files
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+Pods/
+*.podspec
+
+# Carthage
+Carthage/Build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Packages/
+Package.pins
+Package.resolved
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Code Injection
+iOSInjectionProject/
+
+# ============================================
+# JVM Platform
+# ============================================
+target/
+out/
+production/
+
+# Maven
+.mvn/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ============================================
+# Testing (Excluded)
+# ============================================
+**/src/test/
+**/src/androidTest/
+**/src/iosTest/
+**/src/jvmTest/
+**/src/commonTest/
+test/
+androidTest/
+iosTest/
+jvmTest/
+commonTest/
+*Test/
+*test/
+*.test.kt
+*Test.kt
+*Tests.kt
+*.test.kts
+test-results/
+test-output/
+.testlog/
+
+# Test coverage reports
+coverage/
+.coverage/
+*.lcov
+jacoco.xml
+htmlcov/
+
+# ============================================
+# Local Configuration
+# ============================================
+local.properties
+secrets.properties
+config.properties
+*.local
+.env
+.env.local
+.env.*.local
+
+# API Keys & Secrets
+**/apiKeys.kt
+**/secrets.kt
+**/credentials.kt
+
+# ============================================
+# macOS
+# ============================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ============================================
+# Windows
+# ============================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# ============================================
+# Linux
+# ============================================
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# Logs & Temporary Files
+# ============================================
+*.log
+*.log.*
+logs/
+log/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~.nib
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================
+# Documentation Build
+# ============================================
+docs/build/
+site/
+_site/
+.jekyll-cache/
+.dokka/
+
+# ============================================
+# Version Control
+# ============================================
+.svn/
+.hg/
+.bzr/
+CVS/
+
+# ============================================
+# Miscellaneous
+# ============================================
+*.orig
+*.rej
+*.backup
+.cache/
+.temp/
+.tmp/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Memory dumps
+*.dump
+hs_err_pid*
+replay_pid*
+
+# ============================================
+# Project Specific
+# ============================================
+# Add any project-specific ignores below
